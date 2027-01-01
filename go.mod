@@ -1,6 +1,6 @@
 module gin-boilerplate
 
-go 1.17
+go 1.25.0
 
 require (
 	github.com/gin-gonic/gin v1.7.7
@@ -46,7 +46,7 @@ require (
 	github.com/ugorji/go/codec v1.2.6 // indirect
 	golang.org/x/crypto v0.0.0-20220214200702-86341886e292 // indirect
 	golang.org/x/sys v0.0.0-20220307203707-22a9840ba4d7 // indirect
-	golang.org/x/text v0.3.7 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	google.golang.org/protobuf v1.27.1 // indirect
 	gopkg.in/ini.v1 v1.66.2 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
